@@ -80,6 +80,6 @@ El servidor estará disponible en:
 
 ## Autor
 
-Nombre: ESCRIBE TU NOMBRE
+Nombre: Diego Peredo
 
-Fecha: ESCRIBE LA FECHA DE ENTREGA
+Fecha: 04/12/2026
